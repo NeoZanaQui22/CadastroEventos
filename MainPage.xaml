@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CalculoCombustivelMAUI.MainPage"
+             Title="Cálculo de Combustível">
+
+    <ScrollView>
+        <StackLayout Padding="20" Spacing="15">
+            <!-- Novos campos para Marca e Modelo -->
+            <Label Text="Marca do Veículo" FontAttributes="Bold" />
+            <Entry x:Name="MarcaEntry" Placeholder="Ex: Toyota" />
+
+            <Label Text="Modelo do Veículo" FontAttributes="Bold" />
+            <Entry x:Name="ModeloEntry" Placeholder="Ex: Corolla" />
+
+            <!-- Campos existentes (assumidos) -->
+            <Label Text="Preço do Etanol (R$/litro)" FontAttributes="Bold" />
+            <Entry x:Name="EtanolEntry" Placeholder="Ex: 4.50" Keyboard="Numeric" />
+
+            <Label Text="Preço da Gasolina (R$/litro)" FontAttributes="Bold" />
+            <Entry x:Name="GasolinaEntry" Placeholder="Ex: 6.00" Keyboard="Numeric" />
+
+            <!-- Botão de cálculo -->
+            <Button x:Name="CalcularButton" Text="Qual compensa mais?" Clicked="OnCalcularClicked" BackgroundColor="LightBlue" />
+
+            <!-- Label para resultado -->
+            <Label x:Name="ResultadoLabel" FontSize="18" HorizontalTextAlignment="Center" />
+        </StackLayout>
+    </ScrollView>
+</ContentPage>
